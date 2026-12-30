@@ -1,11 +1,11 @@
-# مركز الابراج للتسوق — `v3.2.0` (إصلاح مقاس الصور ومعرض حتى 10 صور)
+# مركز الابراج للتسوق — `v3.3.0` (قفل التمرير وحصر التحكم داخل النافذة)
 
 ## الروابط المباشرة
 
-- **⚙️ نسخة الإدارة للمالك (APK مع اختيار حتى 10 صور + عرض متوازن غير مقصوص):**
-  [⬇️ تحميل AlAbrajShopping-v3.2.0-Admin.apk (1020 KB)](https://raw.githubusercontent.com/weweyaho-ui/alabraj-shopping-apk/main/AlAbrajShopping-v3.2.0-Admin.apk)
-- **🛍️ نسخة العملاء (APK نظيف بدون إدارة + عرض حتى 10 صور متوازنة):**
-  [⬇️ تحميل AlAbrajShopping-v3.2.0-Customers.apk (1008 KB)](https://raw.githubusercontent.com/weweyaho-ui/alabraj-shopping-apk/main/AlAbrajShopping-v3.2.0-Customers.apk)
+- **⚙️ نسخة الإدارة للمالك (APK مع اختيار حتى 10 صور + عرض متوازن + قفل كامل للخلفية):**
+  [⬇️ تحميل AlAbrajShopping-v3.3.0-Admin.apk](https://raw.githubusercontent.com/weweyaho-ui/alabraj-shopping-apk/main/AlAbrajShopping-v3.3.0-Admin.apk)
+- **🛍️ نسخة العملاء (APK نظيف بدون إدارة + قفل كامل للخلفية داخل النوافذ):**
+  [⬇️ تحميل AlAbrajShopping-v3.3.0-Customers.apk](https://raw.githubusercontent.com/weweyaho-ui/alabraj-shopping-apk/main/AlAbrajShopping-v3.3.0-Customers.apk)
 - **☁️ لوحة الإدارة السحابية:**
   https://alabraj-store-api-608541227783.europe-west2.run.app/admin
 - **🌐 المتجر الحي على الويب:**
@@ -13,11 +13,10 @@
 - **🔒 سياسة الخصوصية:**
   https://weweyaho-ui.github.io/alabraj-shopping-apk/privacy.html
 
-## جديد `v3.2.0`
-- إصلاح تمدّد شبكة نافذة تفاصيل المنتج (`.pd-layout`) عبر `minmax(0, 1fr)` و`min-width: 0` و`overflow-x: hidden` بحيث لا يدفع شريط المصغّرات (حتى 10 صور) العرض خارج شاشة الجوال.
-- تحويل عرض الصور في المعرض والبطاقات والسلة والمفضلة والمقارنة والإدارة إلى `object-fit: contain` مع ارتفاع متوازن (`clamp(220px, 66vw, 310px)` على الجوال) لمنع تكبير أو قصّ أي صورة عمودية أو أفقية أو بوستر.
-- ضبط ضغط الصور في نافذة الإدارة المحلية (`640px` / `0.72`) لتحمّل حتى 10 صور بسلاسة.
+## جديد `v3.3.0`
+- تثبيت الصفحة الخلفية بالكامل (`position: fixed` + حفظ موقع التمرير واستعادته بنفس النقطة + `overscroll-behavior: none` + `inert` للعناصر الخلفية) عند فتح أي نافذة أو درج أو عارض صور.
+- منع التمرير أو اللمس في المناطق الفارغة (`.backdrop` / رأس النافذة) من تحريك الخلفية أو إغلاق النافذة بالخطأ؛ يبقى التحكم محصوراً داخل النافذة المختارة وتُغلق بزر `×` أو زر الرجوع فقط.
 
 ## البصمات (SHA-256)
-- **Admin APK v3.2.0:** `68205c2427a45354170505d5b3c8667481a886769188770bdab8851233506ec9`
-- **Customers APK v3.2.0:** `f5c779f74a988b7588aabe6e3ba19bfa6709fb6a11e30af6fca9cbf9bdf1b746`
+- **Admin APK v3.3.0:** `6403ecb54c23173548ff3a4486bc2ce7ee1e0c4a08958847ac25602d2e4c56b5`
+- **Customers APK v3.3.0:** `dc3419a334a94a5a5ecd6c8f974519884d4f6ea40327d6d8e7ab3125e6ef390a`
