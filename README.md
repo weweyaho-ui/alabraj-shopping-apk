@@ -1,23 +1,19 @@
-# مركز الابراج للتسوق — تطبيق أندرويد (APK)
+# مركز الابراج للتسوق — النسخة النهائية (`v1.3.0` — Android 16 / API 36)
 
-## تحميل النسخة المصححة مباشرة على جوال أندرويد (v1.2.0)
+## روابط التحميل المباشرة
 
-**[⬇️ اضغط هنا لتحميل AlAbrajShopping-v1.2.0.apk (1.0 MB)](https://github.com/weweyaho-ui/alabraj-shopping-apk/raw/main/AlAbrajShopping-v1.2.0.apk)**
+- **📱 النسخة النهائية للجوال المحلي (APK — تتضمن `⚙️ إدارة المتجر`):**
+  [⬇️ تحميل AlAbrajShopping-v1.3.0-Final.apk (1.0 MB)](https://raw.githubusercontent.com/weweyaho-ui/alabraj-shopping-apk/main/AlAbrajShopping-v1.3.0-Final.apk)
+- **🏪 حزمة Google Play الرسمية (AAB — نظيفة للعملاء، `API 36`، مفحوصة بـ `bundletool`):**
+  [⬇️ تحميل AlAbrajShopping-v1.3.0-PlayStore.aab (985 KB)](https://raw.githubusercontent.com/weweyaho-ui/alabraj-shopping-apk/main/AlAbrajShopping-v1.3.0-PlayStore.aab)
+- **🔒 رابط سياسة الخصوصية العام (لصقه في Google Play Console):**
+  https://weweyaho-ui.github.io/alabraj-shopping-apk/privacy.html
 
-## معلومات النسخة
-- **اسم التطبيق:** مركز الابراج للتسوق
-- **الإصدار:** `1.2.0` (`versionCode: 3`) — نسخة مصححة ومقواة للتوافق مع جميع هواتف أندرويد 7.0 إلى 16
-- **الحزمة:** `com.alabraj.shopping`
-- **SHA-256:** `1176af3c73afb8612e90a99df5027f3fae213179ecea368b9e810eb514378278`
+## ملفات صفحة المتجر (مجلد `play-store/`)
+- `icon-512.png` (`512×512`)
+- `feature-graphic-1024x500.png` (`1024×500`)
+- `01-home-hero.png` .. `05-cart-whatsapp.png` (`1080×1920`)
 
-## إصلاحات v1.2.0
-- التحويل إلى Java 8 نظيف وإزالة الأصناف الاصطناعية، مع مطابقة هيكل وتنسيقات `Om811ar` المجربة.
-- التحميل المباشر من `file:///android_asset/www/index.html` بدل اعتراض الشبكة.
-- إضافة إعدادات Android 15 (`windowOptOutEdgeToEdgeEnforcement`) وتهيئة أشرطة النظام بأمان بعد `setContentView`.
-- إضافة شاشة عرض تشخيص الخطأ باللغة العربية في حال تعذر تشغيل WebView على أي جهاز.
-- الحفاظ الكامل على تبويب **⚙️ إدارة المتجر** (`#admin` أو 5 ضغطات على سطر الحقوق)، اختيار الصور من الهاتف، الفيديو، العملات والتوصيل، وتنزيل ملف `index.html`.
-
-## طريقة التثبيت
-1. إذا كانت النسخة القديمة `v1.0.0` أو `v1.1.0` مثبتة، احذفها أولاً أو ثبّت `v1.2.0` فوقها مباشرة.
-2. اضغط رابط التحميل أعلاه من متصفح الجوال، وافتح ملف `AlAbrajShopping-v1.2.0.apk`.
-3. اسمح بـ **«التثبيت من هذا المصدر»** ثم اضغط **تثبيت**.
+## البصمات (SHA-256)
+- **APK:** `78dfc93f4a5019ee9f28c9de7ae54ecd25f6bb2862e63e693acb11de91576e48`
+- **AAB:** `40432ae8d7ac3f9a04cc648d1d337648d2fda82a2b9c0d31711bea2b44204976`
